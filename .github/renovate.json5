@@ -25,5 +25,10 @@
       pinDigests: true,
       automerge: true,
     },
+    {
+      description: "Major updates need a human review (all managers)",
+      matchUpdateTypes: ["major"],
+      automerge: false,
+    },
   ],
 }
