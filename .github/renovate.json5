@@ -27,7 +27,7 @@
     },
     {
       description: "Major updates need a human review (all managers)",
-      matchUpdateTypes: ["major"],
+      matchUpdateTypes: ["major", "replacement"],
       automerge: false,
     },
   ],
